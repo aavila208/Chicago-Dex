@@ -61,3 +61,4 @@ using (auth.uid() = user_id);
 
 - The app uses **Supabase anonymous auth** (`signInAnonymously`) so you can save visits without building a full login UI.
 - Building POIs are restricted to **named** buildings to avoid flooding the map.
+# chicago-dex
